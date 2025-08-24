@@ -1,0 +1,5 @@
+{
+  "name": "Copy of X (Twitter) Dark History Cleaner",
+  "description": "A web application that allows users to log in with their X (Twitter) account, view their past posts, and delete selected posts in bulk. This serves as a tool to clean up one's post history.",
+  "requestFramePermissions": []
+}
